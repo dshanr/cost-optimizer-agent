@@ -1,0 +1,8 @@
+service.description,sku.description,project.id,resource.name,location.region,usage_start_time,usage_end_time,usage.amount,usage.unit,cost,credits,labels
+Compute Engine,N2 Instance Core running in Americas,shop-prod,prod-api-01,us-central1,2026-06-01T00:00:00Z,2026-07-01T00:00:00Z,730,h,420.00,-20.00,"{""environment"":""prod"",""team"":""checkout""}"
+Compute Engine,N2 Instance Core running in Americas,shop-dev,dev-worker-01,us-central1,2026-06-01T00:00:00Z,2026-07-01T00:00:00Z,730,h,210.00,0,"{""environment"":""dev"",""team"":""platform""}"
+Compute Engine,E2 Instance Core running in Americas,shop-prod,idle-batch-01,us-east1,2026-06-01T00:00:00Z,2026-07-01T00:00:00Z,730,h,165.00,0,"{""environment"":""prod""}"
+Compute Engine,Persistent Disk SSD Capacity,shop-prod,orphan-disk-17,us-central1,2026-06-01T00:00:00Z,2026-07-01T00:00:00Z,500,GiBy.mo,85.00,0,"{""team"":""analytics""}"
+Cloud SQL,Cloud SQL for PostgreSQL: Regional vCPU,shop-prod,orders-db,us-central1,2026-06-01T00:00:00Z,2026-07-01T00:00:00Z,1460,h,610.00,-30.00,"{""environment"":""prod""}"
+Cloud Storage,Standard Storage US Multi-region,shop-prod,archive-bucket,us,2026-06-01T00:00:00Z,2026-07-01T00:00:00Z,12000,GiBy.mo,240.00,0,"{""data_class"":""internal""}"
+BigQuery,Analysis,shop-analytics,,us,2026-06-01T00:00:00Z,2026-07-01T00:00:00Z,3300,TiBy,182.00,-12.00,"{}"

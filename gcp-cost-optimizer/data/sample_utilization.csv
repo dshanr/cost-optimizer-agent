@@ -1,0 +1,7 @@
+resource_id,cpu_p95,memory_p95,network_gb_per_day,measurement_days,attached,last_access_days,environment
+prod-api-01,47,61,18.2,30,,,prod
+dev-worker-01,31,45,2.4,30,,,dev
+idle-batch-01,2.1,8,0.03,30,,,prod
+orphan-disk-17,,,,30,false,,prod
+orders-db,18,48,1.2,30,,,prod
+archive-bucket,,,,30,,180,prod
